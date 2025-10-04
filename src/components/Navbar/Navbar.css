@@ -1,0 +1,41 @@
+.menu
+{
+    background-color: black;
+}
+
+
+.navbar
+{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+}
+.logo
+{
+    flex-basis: 20%;
+}
+
+.logo img 
+{
+    width:90px;
+}
+.menu-list
+{
+    flex-basis: 55%;
+}
+.menu-list ul
+{
+    list-style: none;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu-list ul li
+{
+    cursor: pointer;
+}
+.contact-btn
+{
+    flex-basis: 20%;
+}

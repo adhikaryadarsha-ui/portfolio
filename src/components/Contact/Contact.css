@@ -1,0 +1,56 @@
+.contact
+{
+    display:flex;
+    justify-content: space-between;
+
+}
+.left-contact
+{
+    flex-basis: 60%;
+}
+.left-contact h4 
+{
+     font-size: 40px;
+    font-weight: 700;
+    background: linear-gradient(270deg, #DF8908 50.41%, #B415FF 90.25%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 15px;
+}
+.address li
+{
+    list-style: none;
+    margin: 15px 0;
+    display: inline-flex;
+}
+.address li img 
+{
+    width: 20px;
+    margin-right: 10px;
+}
+.right-contact
+{
+    flex-basis: 50%;
+}
+.contact-right input, .contact-right textarea {
+    border: none;
+    width: 100%;
+    padding: 18px 0 18px 20px;
+    border-radius: 4px;
+    background: #32323c;
+    color: #a0a0a0;
+    font-family: Outfit;
+    font-size: 18px;
+}
+.contact-right label {
+    color: #d8d8d8;
+}
+.contact-right {
+    flex-basis: 55%;
+    display: flex
+;
+    flex-direction: column;
+    align-items: start;
+    gap: 15px;
+}

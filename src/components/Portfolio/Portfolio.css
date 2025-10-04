@@ -1,0 +1,21 @@
+.portfolio
+{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.portfolio-img
+{
+    flex-basis: 30%;
+    margin: 10px 0;
+}
+.portfolio-img img 
+{
+    width: 100%;
+}
+.showbutton
+{
+    width: 200px;
+    margin:20px auto;
+}

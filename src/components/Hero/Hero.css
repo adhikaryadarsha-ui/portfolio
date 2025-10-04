@@ -1,0 +1,59 @@
+.profile-image
+{
+    width:150px;
+    margin: 0 auto;
+}
+.profile-image img 
+{
+    border-radius: 50%;
+    width:200px;
+    height:200px;
+    object-fit: cover;
+    
+}
+.profile-content
+{
+    text-align: center;
+    max-width: 750px;
+    margin: 50px auto;
+}
+.profile-content-text h1 
+{
+    font-size: 60px;
+    line-height: 1.0;
+    margin-bottom: 15px;
+}
+.profile-content-text p 
+{
+    max-width: 600px;
+    margin: 25px auto;
+    font-size: 16px;
+}
+.hero-buttons
+{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    gap:30px;
+    margin: 15px auto;
+    max-width: 400px;
+    
+}
+.resume
+{
+    padding: 15px 20px;
+    border-radius: 50px;
+    font-size: 14px;
+    cursor: pointer;
+    color:#000;
+}
+.color
+{
+
+    font-weight: 700;
+    background: linear-gradient(270deg, #DF8908 50.41%, #B415FF 90.25%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 15px;
+}
